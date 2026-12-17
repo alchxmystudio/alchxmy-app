@@ -20,7 +20,7 @@ const NavLogo = () => {
         height={12}
         priority
       />
-      <h1 className="font-black hidden sm:block">ALCHXMY STUDIO</h1>
+      <h1 className="font-black hidden sm:block font-mono">ALCHXMY STUDIO</h1>
     </Link>
   );
 };

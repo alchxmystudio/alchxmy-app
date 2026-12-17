@@ -7,23 +7,17 @@ export default function Home() {
         <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-center py-10 px-4 sm:items-start">
           <section className="flex flex-col items-center gap-5 py-8 px-4 w-full">
             <div className="sm:w-[60%]">
-              <p className="text-center">
-                Building systems and structures that distribute power to the
-                people that run them. Next stop:{" "}
-                <span className="font-serif italic">mutual flourishing</span>.
-              </p>
-            </div>
-            <div>
-              <div className="border-solid border dark:border-white/75 px-5 py-2.5 rounded-md">
-                Hop on 🚀
-              </div>
+              <h1 className="font-serif text-3xl italic text-center max-w-[25ch] 800:max-w-[28ch] mx-auto">
+                We&apos;re restructuring the way we look at connection, society,
+                and the world.
+              </h1>
             </div>
           </section>
         </main>
         <footer>
           <Link
             href="/log"
-            className="text-slate-900/30 dark:text-amber-50/30 pb-5"
+            className="font-mono text-slate-900/30 dark:text-amber-50/30 pb-5"
           >
             Last updated Dec 16, 1:05 PM
           </Link>

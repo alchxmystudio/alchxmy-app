@@ -4,7 +4,7 @@ import "./globals.css";
 import Navigation from "@/components/navBar";
 
 const ebGaramond = EB_Garamond({
-  variable: "--font-ebgaramond-serif",
+  variable: "--font-eb-garamond",
   subsets: ["latin"],
 });
 
@@ -25,7 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${ebGaramond.variable} ${courierPrime.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col px-5">
+      <body className="min-h-full flex flex-col px-3 sm:px-5">
         <Navigation />
         {children}
       </body>

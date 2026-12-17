@@ -2,6 +2,12 @@ Thu, Dec 17, 2026
 
 - updated README.md with more general descriptions
 
+Taglines:
+
+- We're building better ways to navigate liminality.
+- We're a group of friendly humans working to make the world feel more like home.
+- Time as a shared resource. (8H)
+
 Started: November 19, 2026 21:03, Los Angeles, CA
 
 Current Intentions:
